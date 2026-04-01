@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InfraData | Monitoreo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="mensajeSistema" class="mensaje"></div>
+
+    <div id="seccionPublica" class="split-container">
+        <div class="split-left">
+            <div class="brand-info">
+                <h1>🏢 InfraData</h1>
+                <p class="tagline">Plataforma Digital para el Monitoreo de Infraestructura Comunitaria</p>
+                <div class="ods-card">
+                    <span class="ods-icon">⚙️</span>
+                    <div>
+                        <h3>Alineado al ODS 9</h3>
+                        <p>Construir infraestructuras resilientes, promover la industrialización inclusiva y sostenible y fomentar la innovación.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="split-right">
+            <div class="form-container">
+                <div class="form-tabs">
+                    <h2 style="color: var(--color-secundario); margin-bottom: 20px;">Acceso al Sistema</h2>
+                </div>
+                
+                <form id="formLogin" class="modern-form">
+                    <label>Correo Electrónico</label>
+                    <input type="email" id="logCorreo" placeholder="ciudadano@correo.com" required>
+                    <label>Contraseña</label>
+                    <input type="password" id="logPassword" placeholder="••••••••" required>
+                    <button type="submit" class="btn-primario">Iniciar Sesión</button>
+                </form>
+
+                <hr class="divider">
+
+                <form id="formRegistro" class="modern-form">
+                    <h3 style="text-align: center; margin-bottom: 15px; color: #7f8c8d;">¿Nuevo Ciudadano?</h3>
+                    <input type="email" id="regCorreo" placeholder="Tu correo" required>
+                    <input type="password" id="regPassword" placeholder="Crea una contraseña" required>
+                    <button type="submit" class="btn-secundario">Registrarse</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div id="seccionPrivada" class="dashboard-container" style="display: none;">
+        <nav class="sidebar">
+            <h2>🏢 InfraData</h2>
+            <ul>
+                <li class="active">📍 Panel Principal</li>
+                <li>🗺️ Mapa de Reportes</li>
+                <li>⚙️ Configuración</li>
+            </ul>
+            <button id="btnCerrarSesion" class="btn-rojo">Cerrar Sesión</button>
+        </nav>
+        
+        <main class="main-content">
+            <header class="dash-header">
+                <h2>Panel de Gestión Ciudadana</h2>
+                <span class="user-badge">🟢 Ciudadano Conectado</span>
+            </header>
+            
+            <div class="dash-cards">
+                <div class="card">
+                    <h3>Reportes Activos</h3>
+                    <p class="big-number">12</p>
+                </div>
+                <div class="card">
+                    <h3>Infraestructura Reparada</h3>
+                    <p class="big-number">4</p>
+                </div>
+            </div>
+
+            <div class="dash-actions">
+                <button id="btnConsultarDatos" class="btn-primario">Sincronizar Datos Seguros del Servidor</button>
+                <div id="datosProtegidos" class="datos-caja"></div>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
